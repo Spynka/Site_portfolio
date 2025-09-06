@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;700&family=Open+Sans:wght@400&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <div class="logo"></div>
+            <div class="nav-group">
+                <nav class="menu">
+					<a href="pr_1.html">ПР №1</a>
+					<a href="pr_2.html">ПР №2</a>
+					<a href="pr_3.html">ПР №3</a>
+					<a href="pr_4.html">ПР №4</a>
+					<a href="pr_5.html">ПР №5</a>
+					<a href="pr_6.html">ПР №6</a>
+					<a href="index.html">ГЛАВНАЯ</a>
+					<a href="pr_8.html">ПР №8</a>
+
+                </nav>
+                <div class="burger-menu">
+                    <div class="burger-line"></div>
+                    <div class="burger-line"></div>
+                    <div class="burger-line"></div>
+                </div>
+            </div>
+            <nav class="mobile-menu">
+                <a href="pr_1.html">ПР №1</a>
+                <a href="pr_2.html">ПР №2</a>
+                <a href="pr_3.html">ПР №3</a>
+                <a href="pr_4.html">ПР №4</a>
+                <a href="pr_5.html">ПР №5</a>
+                <a href="pr_6.html">ПР №6</a>
+				<a href="index.html">ГЛАВНАЯ</a>
+                <a href="pr_8.html">ПР №8</a>        
+            </nav>
+            <a href="https://t.me/takoj_vot_chelovek" target="_blank">
+                <button class="contact-button">Связаться</button>
+            </a>
+        </header>
+    
+	</div>
+        <main>
+            
+            <div class="container">
+				<h1 class="main-title">Практическая работа №7</h1>
+				<section class="animation-section">
+					<div class="animation">
+						<div class="video-container">
+							<iframe src="links/7/анимация_20текста.html" class="animation-frame" scrolling="no"></iframe>
+						</div>
+					</div>
+					<div class="text">
+						<p>В процессе выполнения практической работы был выбран куплет песни "Я хочу быть с тобой" группы Наутилус Помпилиус. Основной целью анимации стало передать смысл каждой строчки текста, используя различные инструменты работы с текстом в программе Adobe Animate.</p>
+						<p>Я экспериментировала с различными анимациями, такими как движение, сборка букв, поворот и смена формы и цвета. Также были использованы маскирующие слои, что добавило дополнительный уровень выразительности в анимацию. </p>
+					</div>
+                </section>
+                <section class="buttons-section">
+                    <a href="pr_6.html" target="_blank">
+                        <button class="nav-btn back">Назад</button>
+                    </a>
+                    <a href="pr_8.html" target="_blank">
+                        <button class="nav-btn next">Далее</button>
+                    </a>
+                </section>
+                <section class="content-section">
+                    
+                    <div class="text">
+                        <h1 class="main-title">Впечатления</h1>
+                        <p>Впечатления от работы остались исключительно положительными. Мне очень понравилось работать с масками, так как это позволило создать интересные визуальные эффекты и сделать анимацию более динамичной. Я довольна результатом, который получился в итоге. Анимация не только передает смысл текста, но и вызывает эмоциональный отклик.</p>
+                    </div>
+                    <div class="image">
+                        <img src="images/эмоция.png" alt="Описание изображения">
+                    </div>
+                </section>
+            </div>
+            <footer class="footer">
+                <div class="container-footer">
+                    <div class="logo"></div>
+                    <p>© Смирнова Ксения 2025 год</p>
+                    <a href="https://t.me/takoj_vot_chelovek" target="_blank">
+                        <button class="contact-button">Связаться</button>
+                    </a>
+                </div>
+            </footer>
+        </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const burgerMenu = document.querySelector('.burger-menu');
+            const mobileMenu = document.querySelector('.mobile-menu');
+            
+            burgerMenu.addEventListener('click', function() {
+                this.classList.toggle('active');
+                mobileMenu.classList.toggle('active');
+            });
+            
+            // Закрытие меню при клике на ссылку
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', function() {
+                    burgerMenu.classList.remove('active');
+                    mobileMenu.classList.remove('active');
+                });
+            });
+            
+            // Закрытие меню при клике вне его области
+            document.addEventListener('click', function(e) {
+                if (!e.target.closest('.burger-menu') && !e.target.closest('.mobile-menu')) {
+                    burgerMenu.classList.remove('active');
+                    mobileMenu.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

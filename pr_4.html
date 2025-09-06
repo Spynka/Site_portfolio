@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;700&family=Open+Sans:wght@400&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="./css/styles.css">
+	<style>
+		.video-container {
+		position: relative;
+		width: 100%;
+		padding-top: 70%;
+	}
+	</style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <div class="logo"></div>
+            <div class="nav-group">
+                <nav class="menu">
+                    <a href="pr_1.html">ПР №1</a>
+                    <a href="pr_2.html">ПР №2</a>
+                    <a href="pr_3.html">ПР №3</a>
+                    <a href="index.html">ГЛАВНАЯ</a>
+                    <a href="pr_5.html">ПР №5</a>
+                    <a href="pr_6.html">ПР №6</a>
+                    <a href="pr_7.html">ПР №7</a>
+                    <a href="pr_8.html">ПР №8</a>
+                </nav>
+                <div class="burger-menu">
+                    <div class="burger-line"></div>
+                    <div class="burger-line"></div>
+                    <div class="burger-line"></div>
+                </div>
+            </div>
+            <nav class="mobile-menu">
+                <a href="pr_1.html">ПР №1</a>
+                <a href="pr_2.html">ПР №2</a>
+                <a href="pr_3.html">ПР №3</a>
+                <a href="index.html">ГЛАВНАЯ</a>
+                <a href="pr_5.html">ПР №5</a>
+                <a href="pr_6.html">ПР №6</a>
+                <a href="pr_7.html">ПР №7</a>
+                <a href="pr_8.html">ПР №8</a>
+        
+            </nav>
+            <a href="https://t.me/takoj_vot_chelovek" target="_blank">
+                <button class="contact-button">Связаться</button>
+            </a>
+        </header>
+    
+	</div>
+        <main>
+            
+            <div class="container">
+				<h1 class="main-title">Практическая работа №4</h1>
+				<section class="animation-section">
+					<div class="animation">
+						<div class="video-container">
+							<iframe src="links/4/Животные.html" class="animation-frame" scrolling="no"></iframe>
+						</div>
+					</div>
+					<div class="text">
+						<p>Четвертая практическая работа в Adobe Animate представляет собой бесконечный цикл прогулки котика и его друзей по лесу без остановки.</p>
+						<p>Для анимации в программе было отрисовано 3 персонажа: котик, птичка и зайчик. Каждый из животных был нарисован на отдельном слое, что облегчило процесс анимации и позволило избежать слипания фигур. Анимация персонажей создана с помощью символов.</p>
+					</div>
+                </section>
+                <section class="buttons-section">
+                    <a href="pr_3.html" target="_blank">
+                        <button class="nav-btn back">Назад</button>
+                    </a>
+                    <a href="pr_5.html" target="_blank">
+                        <button class="nav-btn next">Далее</button>
+                    </a>
+                </section>
+                <section class="content-section">
+                    
+                    <div class="text">
+                        <h1 class="main-title">Впечатления</h1>
+                        <p>Отрисовка в Adobe Animate оказалась не самой удобной: фигуры могут неожиданно "склеиться", если не следить за слоями.</p> 
+						<p>Работа над анимацией принесла мне много удовольствия. Мне особенно понравилось создавать персонажей и видеть, как они оживают на экране. Несмотря на некоторые трудности, связанные с отрисовкой, я была довольна результатом. Работа над покадровой анимацией в Adobe Animate стала для меня настоящим вызовом. Интерфейс программы поначалу казался сложным и непонятным, а каждый кадр требовал кропотливого внимания и терпения.</p> 
+                        
+                    </div>
+                    <div class="image">
+                        <img src="images/Group 71.png" alt="Описание изображения">
+                    </div>
+                </section>
+            </div>
+            <footer class="footer">
+                <div class="container-footer">
+                    <div class="logo"></div>
+                    <p>© Смирнова Ксения 2025 год</p>
+                    <a href="https://t.me/takoj_vot_chelovek" target="_blank">
+                        <button class="contact-button">Связаться</button>
+                    </a>
+                </div>
+            </footer>
+        </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const burgerMenu = document.querySelector('.burger-menu');
+            const mobileMenu = document.querySelector('.mobile-menu');
+            
+            burgerMenu.addEventListener('click', function() {
+                this.classList.toggle('active');
+                mobileMenu.classList.toggle('active');
+            });
+            
+            // Закрытие меню при клике на ссылку
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', function() {
+                    burgerMenu.classList.remove('active');
+                    mobileMenu.classList.remove('active');
+                });
+            });
+            
+            // Закрытие меню при клике вне его области
+            document.addEventListener('click', function(e) {
+                if (!e.target.closest('.burger-menu') && !e.target.closest('.mobile-menu')) {
+                    burgerMenu.classList.remove('active');
+                    mobileMenu.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

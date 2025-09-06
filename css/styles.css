@@ -1,0 +1,628 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	background: url('../images/1.png');
+	background-size: cover;
+	font-family: 'Montserrat Alternates', sans-serif;
+	color: white;
+	margin: 0;
+	overflow-x: hidden;
+}
+
+.container {
+	max-width: 1420px;
+	margin: 0 auto;
+}
+
+.header {
+	display: flex;
+	align-items: center;
+	padding: 20px 0;
+	position: relative;
+	margin-bottom: 50px;
+}
+
+.logo {
+	background-color: #fff;
+	width: 60px;
+	height: 60px;
+	border-radius: 50%;
+	background: url('../images/logo.png');
+	margin-right: 33px;
+
+}
+
+.nav-group {
+	display: flex;
+	align-items: center;
+	flex-grow: 1; 
+}
+
+.menu {
+	display: flex;
+	gap: 20px;
+}
+
+.menu a {
+	text-decoration: none;
+	color: #fff;
+	font-weight: 400;
+	transition: color 0.3s;
+}
+
+.menu a:hover {
+	color: #666;
+}
+
+.contact-button {
+	width: 340px;
+	height: 60px;
+	background-color: transparent;
+	border: 2px solid white;
+	border-radius: 30px;
+	color: white;
+	font-family: 'Montserrat Alternates', sans-serif;
+	font-size: 24px;
+	cursor: pointer;
+	transition: background-color 0.3s, color 0.3s;
+	margin-left: auto; 
+}
+
+.experience-button {
+	width: 340px;
+	height: 60px;
+	background-color: transparent;
+	border: 2px solid white;
+	border-radius: 30px;
+	color: white;
+	font-family: 'Montserrat Alternates', sans-serif;
+	font-size: 24px;
+	cursor: pointer;
+	transition: background-color 0.3s, color 0.3s;
+	margin-left: auto; 
+	margin-top: 50px;
+}
+
+.contact-button:hover {
+	background-color: #fff;
+	color: #B55807; 
+}
+
+.experience-button:hover {
+	background-color: #fff;
+	color: #B55807; 
+}
+
+.main-title {
+	font-family: 'Montserrat Alternates', sans-serif;
+	font-weight: 700;
+	font-size: 2rem;
+	margin-bottom: 50px;
+	margin-top: 50px;
+
+}
+.animation-section {
+    display: flex;
+    gap: 140px;
+    margin-bottom: 0px;
+}
+
+.animation {
+    flex: 1;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%; /* Соотношение 16:9 (9/16 * 100) */
+    /* Для 9:16 используйте padding-top: 177.78%; */
+}
+
+.animation-frame {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 30px;
+}
+
+.text {
+	flex: 1;
+	line-height: 1.6;
+	font-family: 'Open Sans';
+	font-size: 20px;
+	
+}
+.text p {
+	margin-bottom: 30px;
+
+}
+
+.buttons-section {
+	display: flex;
+	justify-content: center;
+	margin-bottom: 150px;
+	margin-top: 70px;
+	gap: 140px;
+}
+
+.nav-btn {
+	width: 340px;
+	height: 60px;
+	background-color: transparent;
+	border: 2px solid white;
+	border-radius: 30px;
+	color: white;
+	font-family: 'Montserrat Alternates', sans-serif;
+	font-size: 24px;
+	cursor: pointer;
+	transition: background-color 0.3s, color 0.3s; 
+}
+
+
+.nav-btn:hover {
+	background-color: #fff;
+	color: #B55807; 
+}
+
+.content-section {
+	display: flex;
+	gap: 140px;
+	margin-bottom: 150px;
+	margin-top: 0px;
+}
+
+
+
+.image img {
+	width: 100%;
+	height: auto;
+	border-radius: 5px;
+}
+
+.footer {
+	background-color: #000;
+	color: white;
+	padding: 10px 0;
+}
+
+.container-footer {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	max-width: 1420px;
+	margin: 0 auto;
+
+}
+
+/* Бургер меню */
+.burger-menu {
+	display: none;
+	flex-direction: column;
+	justify-content: space-around;
+	width: 30px;
+	height: 25px;
+	cursor: pointer;
+	margin-left: 20px;
+}
+
+.burger-line {
+	width: 100%;
+	height: 3px;
+	background-color: #fff;
+	transition: all 0.3s;
+}
+
+.mobile-menu {
+	display: none;
+	position: absolute;
+	top: 100%;
+	left: 0;
+	width: 100%;
+	background-color: white;
+	box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+	z-index: 1000;
+	flex-direction: column;
+	padding: 20px;
+	border-radius: 30px;
+}
+
+.mobile-menu a {
+	padding: 10px 0;
+	text-decoration: none;
+	color: #B55807;
+	border-bottom: 1px solid #eee;
+}
+
+.mobile-menu a:last-child {
+	border-bottom: none;
+}
+
+.card-section {
+    display: flex;
+    gap: 20px;
+    justify-content: center; /* Центрирование карточек */
+	margin-bottom: 150px;
+	margin-top: 0px;
+}
+
+.card {
+    width: calc(100% - 40px); /* На мобильных - полная ширина с отступами */
+    max-width: 460px; /* Максимальная ширина карточки */
+    height: auto; /* Автоматическая высота */
+    min-height: 740px; /* Минимальная высота */
+    background-color: #831403;
+    border-radius: 40px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s;
+    justify-content: space-between;
+    margin: 0; /* Убираем margin-right, используем gap */
+}
+
+.card:hover {
+    transform: scale(1.05); 
+}
+
+.card-container {
+    display: flex;
+    flex-direction: row; /* Горизонтальное расположение карточек */
+    overflow-x: auto; 
+    width: 100%; 
+    box-sizing: border-box; 
+	margin-bottom: 150px;
+}
+
+.image-container {
+    flex: 1;
+    overflow: hidden;
+    position: relative;
+}
+
+.card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: filter 0.3s;
+    filter: grayscale(100%); 
+}
+
+.card:hover .card-image {
+    filter: grayscale(0%); 
+}
+
+.card-content {
+    padding: 20px;
+    color: white;
+}
+
+.card-content h2 {
+    font-family: 'Montserrat Alternates', sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.card-content p {
+    font-family: 'Open Sans', sans-serif;
+    font-weight: regular;
+    font-size: 24px;
+    margin-top: 40px; 
+}
+/* блок "Мои навыки"*/ 
+.card-2 {
+    width: 460px;
+    height: 360px;
+    border-radius: 20px; 
+    margin-right: 10px; 
+    display: flex;
+    flex-direction: column; 
+    justify-content: space-between; 
+    padding: 10px; 
+	filter: grayscale(100%); 
+}
+
+.card-2:hover {
+    filter: grayscale(0%); 
+}
+
+.icon {
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    height: 50%; 
+}
+
+.icon img {
+    width: 100px;
+    height: 100px;
+}
+.text-3 {
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    text-align: center; 
+    height: 50%; 
+    color: white; 
+}
+
+.text-3 h2 {
+    font-family: 'Montserrat Alternates', sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.text-3 p {
+    font-family: 'Open Sans', sans-serif;
+    font-weight: normal;
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+/* блок "Мой опыт"*/ 
+.content-section h3 {
+    font-size: 32px;
+    font-weight: bold;
+	margin-bottom: 50px;
+	margin-top: 0px;
+}
+
+.card-3 {
+    width: 580px; 
+    height: 640px; 
+    background-color: #fff; 
+    border-radius: 40px; 
+    overflow: hidden; 
+    display: flex;
+    flex-direction: column; 
+    justify-content: space-between; 
+    transition: transform 0.3s; 
+}
+
+.card-3:hover {
+    transform: scale(1.05); 
+}
+
+.card-3-image {
+    width: 100%; 
+    height: 540px; 
+    object-fit: cover; 
+    transition: filter 0.3s; 
+    filter: grayscale(100%); 
+}
+
+.card-3:hover .card-image {
+    filter: grayscale(0%); 
+}
+
+.card-3-content {
+    padding: 20px; 
+    background-color: #fff; 
+}
+
+.card-3-content h2 {
+    font-family: 'Montserrat Alternates', sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+	text-align: center;
+	color: #B55807;
+}
+
+/* Медиазапросы для адаптивности */
+@media (max-width: 992px) {
+	.animation-section, .content-section {
+		flex-direction: column;
+	}
+	
+	.experience-button,.contact-button, .nav-btn {
+		width: 160px;
+		height: 50px;
+		background-color: transparent;
+		border: 2px solid white;
+		border-radius: 30px;
+		color: white;
+		font-family: 'Montserrat Alternates', sans-serif;
+		font-size: 16px;
+		cursor: pointer;
+		transition: background-color 0.3s, color 0.3s;
+		
+	}
+	.card-container {
+    display: flex;
+    overflow-x: auto; 
+    width: 100%; 
+    box-sizing: border-box; 
+	}
+	.content-section {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .content-section .text,
+    .content-section .image,
+    .content-section .image-left {
+        max-width: 100%;
+        width: 100%;
+    }
+    
+    .content-section:nth-child(even) {
+        flex-direction: column;
+    }
+    
+    .card-3 {
+        max-width: 450px;
+    }
+    
+    .card-3-content h2 {
+        font-size: 22px;
+    }
+
+}
+
+@media (max-width: 768px) {
+	.container {
+		max-width: 1420px;
+		margin: 0 auto;
+		padding: 0 33px; /* Добавляем отступы по бокам */
+	}
+
+	.text {
+	flex: 1;
+	order: 2;
+	line-height: 1.6;
+	font-family: 'Open Sans';
+	font-size: 20px;
+	
+	}
+	.menu {
+		display: none;
+	}
+	
+	.burger-menu {
+		display: flex;
+		margin-left: 0px;
+	}
+	
+	.header a:last-child {
+		margin-left: 0px;
+	}
+	
+	.mobile-menu.active {
+		display: flex;
+	}
+	
+	.burger-menu.active .burger-line:nth-child(1) {
+		transform: rotate(45deg) translate(5px, 6px);
+	}
+	
+	.burger-menu.active .burger-line:nth-child(2) {
+		opacity: 0;
+	}
+	
+	.burger-menu.active .burger-line:nth-child(3) {
+		transform: rotate(-45deg) translate(5px, -6px);
+	}
+	.animation-section {
+		display: flex;
+		gap: 40px;
+		margin-bottom: 0px;
+	}
+	.buttons-section {
+		display: flex;
+		justify-content: center;
+		gap: 20px;
+	}
+	.content-section {
+		display: flex;
+		gap: 40px;
+		margin-bottom: 50px;
+		margin-top: 0px;
+	}
+	.card-section {
+	flex-direction: column; /* Вертикальное расположение */
+	align-items: center; /* Центрирование карточек */
+	padding: 20px;
+	}
+
+	.card {
+	width: 100%; /* Карточка занимает всю ширину контейнера */
+	max-width: 460px; /* Но не больше максимальной ширины */
+	height: auto; /* Автоматическая высота */
+	min-height: 600px; /* Минимальная высота для мобильных */
+	margin-bottom: 20px; /* Отступ между карточками */
+	}
+
+	.card:last-child {
+	margin-bottom: 0; /* Убираем отступ у последней карточки */
+	}
+
+	.image-container {
+	min-height: 250px; /* Минимальная высота изображения */
+	}
+
+	.card-content h2 {
+	font-size: 22px; /* Уменьшаем размер заголовка */
+	}
+
+	.card-content p {
+	font-size: 18px; /* Уменьшаем размер текста */
+
+	}
+	.card-3 {
+        border-radius: 30px;
+		width: 100%; /* Карточка занимает всю ширину контейнера */
+		max-width: 460px; /* Но не больше максимальной ширины */
+		height: auto; /* Автоматическая высота */
+		min-height: 380px; /* Минимальная высота для мобильных */
+    }
+    
+    .content-section {
+        flex-direction: column;
+    }
+    
+    .image, .image-left {
+        order: -1; /* Картинка сверху на мобильных */
+        width: 100%;
+    }
+    
+    .card-3-content h2 {
+        font-size: 20px;
+    }
+    
+    .main-title {
+        font-size: 24px;
+    }
+	
+}
+
+@media (max-width: 576px) {
+	.container-footer {
+		flex-direction: column;
+		gap: 20px;
+	}
+	
+	
+	.main-title {
+		font-size: 1.5rem;
+	}
+	
+	.animation-frame {
+		height: 300px;
+	}
+    .card-3 {
+        border-radius: 20px;
+    }
+    
+    .card-3-content {
+        padding: 15px;
+    }
+    
+    .card-3-content h2 {
+        font-size: 18px;
+    }
+    
+    .experience-button,.contact-button {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+	.card-3 {
+        border-radius: 20px;
+    }
+    
+    .card-3-content {
+        padding: 15px;
+    }
+    
+    .card-3-content h2 {
+        font-size: 18px;
+    }
+    
+}
